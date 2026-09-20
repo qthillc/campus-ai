@@ -1,0 +1,15 @@
+HELP.md
+target/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### 本地环境变量 / 密钥，不要提交到 GitHub ###
+.env
+application-local.yml
