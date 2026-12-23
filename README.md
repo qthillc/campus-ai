@@ -1,3 +1,6 @@
+> 另见独立 AI 产品项目：[物问 AI：大学物理静电场与电容 AI 解题教练](./wuwen-ai/README.md)  
+> 在线预览：[https://v.gd/k0g0aZ](https://v.gd/k0g0aZ)
+
 # Campus AI Assistant（校园AI助手）
 
 大二寒假项目：SpringBoot + MySQL + Redis + Vue3 + Docker + AI 接口。
@@ -40,3 +43,5 @@ src/main/resources
 ├── application.yml   配置文件（端口、数据库、Redis）
 └── mapper/*.xml      MyBatis SQL 文件（后续添加）
 ```
+
+
